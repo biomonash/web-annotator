@@ -33,4 +33,4 @@ export const DEFAULT_SETTINGS: AnalysisSettings = {
  * 0 = no cutoff, which together with "top class only" matches the Python PoC.
  * The default is high so that calls are not lost to the strict "top class" rule.
  */
-export const DEFAULT_THRESHOLD = 0.95;
+export const DEFAULT_THRESHOLD = 0.99;
